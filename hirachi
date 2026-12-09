@@ -1,0 +1,47 @@
+package keerthi;
+
+import java.util.Scanner;
+
+class signin{
+	String username="keerthi";
+	int password=12345;
+	void details() {
+		System.out.println(username+" "+password);	
+	}
+	
+}
+class login extends signin{
+	Scanner sc=new Scanner(System.in);
+	void log() {
+	String u=sc.next();
+	int p=sc.nextInt();
+	if(username.equals(u)){
+		if(password==(p)){
+			System.out.println("loged in");
+		}
+		else {
+			System.out.println("invalid password");
+			
+		}}
+		else {
+			System.out.println("invalid username");
+		}
+	}
+	}
+class reset extends signin{
+	void add() {
+		System.out.println("welcome to reset page");
+		details();
+	}
+}
+
+public class ml {
+  public static void main(String[] args) {
+	  reset ob=new reset();
+	  ob.add();
+	  ob.details();
+	  login o=new login();
+	  o.log();
+	  ob.details();
+}
+}
