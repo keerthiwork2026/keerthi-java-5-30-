@@ -1,0 +1,42 @@
+package keerthi;
+class atm{
+	private int pin=1234;
+	protected String acc="1234asd";
+	public String name="keerthi";
+	void show() {
+		this.setPin(pin);
+		this.acc=acc;
+		this.name=name;	
+	}
+	public int getPin() {
+		return pin;
+	}
+	public void setPin(int pin) {
+		this.pin = pin;
+	}
+	
+}
+class g extends atm{
+	
+	void hide() {
+		//System.out.println(pin);private
+		System.out.println(acc);
+		System.out.println(name);
+	}
+	void setpin(int pin) {
+		this.setPin(pin);
+	}
+	void getpin() {
+		System.out.println(getPin());
+	}
+}
+public class en {
+    public static void main(String[] args) {
+		g ob=new g();
+		ob.show();
+		System.out.println(ob.acc);
+		System.out.println(ob.name);
+		ob.setPin(9090);
+		System.out.println(ob.getPin());
+	}
+}
