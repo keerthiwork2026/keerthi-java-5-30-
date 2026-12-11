@@ -1,0 +1,19 @@
+package keerthi;
+
+class cal{
+	void add(int a) {
+		System.out.println(a);
+	}
+	void add(int a,int b) {
+		System.out.println(a+b);
+	}
+	void add(int a,int b,int c) {
+		System.out.println(a+b+c);
+	}
+}
+public class ol {
+     public static void main(String[] args) {
+		cal c=new cal();
+		c.add(34,23,1);
+	}
+}
