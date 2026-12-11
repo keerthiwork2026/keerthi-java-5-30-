@@ -1,0 +1,29 @@
+package keerthi;
+
+class keerthi{
+	int a=10;
+	void javas() {
+		
+		System.out.println("keerthi ");
+	}
+}
+class tharani extends keerthi{
+	void javas() {
+		System.out.println("tharani ");
+		super.javas();
+		System.out.println(super.a);
+	}
+}
+class vikas extends tharani{
+	void javas() {
+		System.out.println("vikas ");
+		super.javas();
+	}
+}
+public class k {
+	public static void main(String[] args) {
+		vikas obj=new vikas();
+		obj.javas();
+		
+	}
+}
